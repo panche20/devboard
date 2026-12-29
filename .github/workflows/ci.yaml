@@ -20,6 +20,10 @@ jobs:
       - name: Docker build & push
         uses: docker/build-push-action@v7
         with:
+          context: ./frontend
           push: true
           tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-fe-master:latest
+          build-args: |
+            NODE_BUILD_IMAGE=node:22-alpine
+            NODE_RUNTIME_IMAGE=node:22-alpine
     
