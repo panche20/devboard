@@ -30,6 +30,7 @@ jobs:
           eslint: true
           prettier: true
           eslint_dir: frontend
+          eslint_extensions: js,jsx
           prettier_dir: frontend
   
   build-and-push:
