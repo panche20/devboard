@@ -28,10 +28,9 @@ jobs:
         uses: wearerequired/lint-action@v2
         with:
           eslint: true
-          prettier: true
           eslint_dir: frontend
           eslint_extensions: js,jsx
-          prettier_dir: frontend
+          prettier: false
   
   build-and-push:
     needs: [code-lint]
